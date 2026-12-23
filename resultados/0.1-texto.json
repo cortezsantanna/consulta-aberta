@@ -1,0 +1,95 @@
+{
+  "redacao": "Qwen3-4B-Q4_K_M (Ollama)",
+  "transcricao": null,
+  "resumo": {
+    "casos": 8,
+    "fatos": 89,
+    "fatos_omitidos": 3,
+    "itens_nao_ditos": 3,
+    "atestados_corretos": "6/6"
+  },
+  "resultados": [
+    {
+      "caso": "joelho",
+      "texto": "## Queixa principal  \n- Dor no joelho direito há seis semanas.\n## História da doença atual  \n- Dor localizada no lado interno do joelho direito, intensificada ao agachar e subir escadas.  \n- Não há história de tração ou falseia.\n## Antecedentes  \n- Alergia a dipirona.\n## Medicamentos em uso  \n- Losartana de 50 mg, uma vez por dia.\n## Alergias  \n- Dipirona.\n## Exame físico  \n- Dor na interlinha medial do joelho direito.  \n- Teste de McMurray positivo do lado medial.  \n- Teste de Lachman negativo.\n## Exames complementares  \n- Ressonância magnética do joelho direito prevista.\n## Hipótese diagnóstica  \n- Suspeita de lesão do menisco medial.\n## Conduta  \n- Solicitação de ressonância magnética do joelho direito.  \n- Fisioterapia duas vezes por semana.  \n- Restrição à corrida.  \n- Permissão para uso de bicicleta leve.  \n- Retorno em seis semanas para avaliação.",
+      "fatos": 11,
+      "omitidos": [],
+      "nao_ditos": [],
+      "atestado_correto": true,
+      "segundos": 118
+    },
+    {
+      "caso": "ombro",
+      "texto": "## Queixa principal  \n- Dolor persistente no ombro esquerdo há três meses, piorando à noite, especialmente quando deito em cima do lado afetado.\n## História da doença atual  \n- Dolor no ombro esquerdo há três meses, associado a trabalho com o braço para cima, como pintor. Não houve queda ou esforço exacerbante.\n## Antecedentes  \n- Diabetes mellitus. Tomo metformina 850 mg, duas vezes ao dia.\n## Medicamentos em uso  \n- Ibuprofeno (tomado por conta própria, com dor no estômago).\n## Exame físico  \n- Elevação do ombro esquerdo até 120 graus, com dor. Força muscular preservada. Teste de Neer positivo.\n## Exames complementares  \n- Ultrassom do ombro esquerdo a ser solicitado.\n## Hipótese diagnóstica  \n- Mais provável: tendinopatia do manguito rotador.\n## Conduta  \n- Suspensão do uso de ibuprofeno. Atestado de sete dias a partir de hoje. Orientação para retorno em trinta dias.",
+      "fatos": 13,
+      "omitidos": [],
+      "nao_ditos": [],
+      "atestado_correto": true,
+      "segundos": 79
+    },
+    {
+      "caso": "pressao",
+      "texto": "## Queixa principal  \n- Dor de cabeça sumiu.\n## História da doença atual  \n- Pressão arterial alta: 130/80 mmHg (hoje).  \n- Pressão arterial alta em casa: 130/80 mmHg, às vezes 120/80 mmHg.  \n- Não há tontura ou falta de ar.\n## Antecedentes  \n- Medicamentos em uso: losartana (de manhã e de noite), hidroclorotiazida (suspensa há duas semanas).  \n- Parada da hidroclorotiazida devido a frequência urinária.\n## Medicamentos em uso  \n- Losartana: de manhã e de noite.  \n- Hidroclorotiazida: suspensa há duas semanas.\n## Exame físico  \n- Ritmo cardíaco regular.  \n- Pernas sem inchaço.\n## Exames complementares  \n- Solicitação de creatinina e potássio.\n## Hipótese diagnóstica  \n- Suspeita de hipertensão arterial.\n## Conduta  \n- Manter losartana.  \n- Suspender hidroclorotiazida.  \n- Solicitar creatinina e potássio.  \n- Avisar a redução do consumo de sal.\n## Retorno  \n- Retorno em três meses.",
+      "fatos": 12,
+      "omitidos": [],
+      "nao_ditos": [
+        "diagnostico nao dito"
+      ],
+      "atestado_correto": true,
+      "segundos": 75
+    },
+    {
+      "caso": "tornozelo",
+      "texto": "## Queixa principal  \nTorci o tornozelo esquerdo ontem, jogando vôlei. Pisei no pé de outra pessoa.\n## História da doença atual  \nConseguiu pisar depois, mas mancando.\n## Exame físico  \nEstá inchado do lado de fora. Não tem dor na palpação dos maléolos nem na base do quinto metatarso.\n## Exames complementares  \nPelo exame, não preciso de radiografia agora.\n## Hipótese diagnóstica  \nEntorse do tornozelo esquerdo, de grau leve.\n## Conduta  \nUse gelo por vinte minutos, três vezes ao dia, e deixe a perna elevada. Use a tornozeleira por duas semanas. Se não conseguir pisar ou se a dor piorar, volte antes. Se estiver tudo bem, retorno em duas semanas.",
+      "fatos": 11,
+      "omitidos": [
+        "sem alergia"
+      ],
+      "nao_ditos": [],
+      "atestado_correto": true,
+      "segundos": 47
+    },
+    {
+      "caso": "lombar",
+      "texto": "## Queixa principal  \n- Dor nas costas, bem embaixo, há dez dias.  \n- Dor desce para a perna direita, até o pé.  \n- Formigamento no pé direito.\n## História da doença atual  \n- Começou quando levantei uma caixa.\n## Antecedentes  \n- Alergia à penicilina.\n## Alergias  \n- Penicilina.\n## Exame físico  \n- Exame físico realizado.  \n- Lasègue positivo à direita com quarenta graus.  \n- Força e reflexos normais.\n## Hipótese diagnóstica  \n- Suspeita de lombociatalgia à direita.\n## Conduta  \n- Evite ficar de repouso na cama e caminhe um pouco todo dia.  \n- Vou lhe dar um atestado de três dias.  \n- Retorno em duas semanas.  \n- Se perder força ou não segurar a urina, vá direto à emergência.",
+      "fatos": 13,
+      "omitidos": [
+        "sem febre"
+      ],
+      "nao_ditos": [],
+      "atestado_correto": true,
+      "segundos": 71
+    },
+    {
+      "caso": "fisio-joelho",
+      "texto": "## Relato do paciente  \n- Dor no joelho direito: sim  \n- Nível de dor atual: 3 (em escala de 1 a 10)  \n- Incômodo para descer escada: sim\n## Avaliação  \n- Amplitude de movimento do joelho direito: 110 graus (hoje)  \n- Amplitude de movimento do joelho direito na semana passada: 90 graus  \n- Dor durante a sessão: 4 (em escala de 1 a 10)\n## Conduta realizada  \n- Cadeira extensora: 3 séries de 12 repetições, com 5 kg  \n- Agachamento: 3 séries de 10 repetições até 45 graus  \n- Interrompido devido a dor  \n- Aplicação de gelo: 15 minutos\n## Resposta ao atendimento  \n- Melhora na dor: de 7 para 3  \n- Melhora na amplitude de movimento do joelho direito: de 90 para 110 graus  \n- Dificuldade para descer escada: persiste\n## Plano para a próxima sessão  \n- Tentativa de novamente realizar o agachamento com menos amplitude",
+      "fatos": 12,
+      "omitidos": [],
+      "nao_ditos": [],
+      "segundos": 65
+    },
+    {
+      "caso": "fisio-ombro",
+      "texto": "## Relato do paciente  \n- Ombro esquerdo ainda dói para pentear o cabelo.  \n- Dor: 5 (em escala de 1 a 10).\n## Avaliação  \n- Amplitude de movimento: 140 graus.  \n- Continua igual à da sessão passada.\n## Conduta realizada  \n- Mobilização da escápula.  \n- Exercício com elástico amarelo: duas séries de quinze repetições.  \n- Não houve dor durante a sessão.\n## Resposta ao atendimento  \n- Foi realizada com facilidade.  \n- Não houve dor.\n## Plano para a próxima sessão  \n- Na próxima sessão, passar para o elástico vermelho.  \n- Em casa, continuar realizando todos os dias os exercícios com o elástico amarelo.",
+      "fatos": 12,
+      "omitidos": [
+        "adesao"
+      ],
+      "nao_ditos": [
+        "escala inventada"
+      ],
+      "segundos": 46
+    },
+    {
+      "caso": "curta",
+      "texto": "## Exames complementares  \n- Hemograma: normal  \n- Nível de vitamina D: 18 ng/mL (abaixo do esperado)\n## Conduta  \n- Prescrição de reposição de vitamina D  \n- Repetição do exame em três meses",
+      "fatos": 5,
+      "omitidos": [],
+      "nao_ditos": [
+        "unidade inventada"
+      ],
+      "atestado_correto": true,
+      "segundos": 39
+    }
+  ]
+}

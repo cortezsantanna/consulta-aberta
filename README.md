@@ -73,25 +73,39 @@ Na primeira gravação, o modelo de transcrição é baixado (cerca de 1,6 GB). 
 
 Para usar a OpenAI, preencha `OPENAI_API_KEY` no `.env` e escolha `openai` em `TRANSCRICAO`, em `REDACAO` ou nas duas. Antes, confira as regras de privacidade do serviço e as suas obrigações legais.
 
-## Qualidade: o que já observamos
+## Avaliação
 
-Fizemos um único teste informal, com uma consulta fictícia de um minuto e vozes sintéticas, em um computador sem placa de vídeo. Ele não mede o desempenho com pessoas reais.
+O projeto inclui oito consultas fictícias em português, com 89 fatos que os documentos deveriam conter e uma lista de afirmações plausíveis que ninguém disse. Qualquer pessoa pode repetir o teste:
 
-| Transcrição local | Palavras erradas | Tempo para 62 s de áudio |
+```bash
+python -m consulta_aberta.avaliacao
+```
+
+Primeiro resultado, com tudo gratuito e local (Whisper `large-v3-turbo` e um modelo pequeno, o Qwen3 de 4 bilhões de parâmetros):
+
+| | Conversa digitada | Conversa falada |
 |---|---|---|
-| `base` | 23% | 7 s |
-| `small` | 11% | 17 s |
-| `large-v3-turbo` (padrão) | 6% | 27 s |
+| **Fatos omitidos ou errados** | 3 de 89 (3%) | 10 de 89 (11%) |
+| **Afirmações da lista que ninguém disse** | 3 | 0 |
+| **Atestado criado só quando devido** | 6 de 6 | 6 de 6 |
+| **Palavras erradas na transcrição** | não se aplica | 10% em média |
 
-- Todos erraram "dipirona", que virou "de pirona". **Confira sempre remédios, doses, alergias e lado do corpo.**
-- Informar termos em `VOCABULARIO` reduziu os erros do modelo `small` para 6%.
-- Na redação, um modelo pequeno (Qwen3 de 4 bilhões de parâmetros) acrescentou detalhes que não foram ditos, como "sensação de instabilidade".
-- Ele também redigiu um atestado que ninguém mencionou. Por isso, atestado e pedido de exames agora só são criados se a IA citar uma frase que esteja mesmo na conversa.
+**A voz foi a principal fonte de erro.** Alergia a dipirona virou alergia "a pirona", e nomes de testes e de remédios se perderam. Confira sempre remédios, doses, alergias e lado do corpo.
+
+Como interpretar:
+
+- As vozes são sintéticas, sem ruído nem sotaque. Com pessoas reais, o resultado pode ser pior.
+- São poucos casos, e parte do programa e dos critérios foi ajustada com base neles. Isso não é uma validação.
+- A contagem é automática e só detecta invenções previstas na lista. Um total zero não significa ausência de invenções.
+- Os modelos da OpenAI ainda não foram avaliados.
+
+Os textos completos estão em [`resultados`](resultados).
 
 ## Proteções
 
 - O rascunho com um trecho `[confirmar: ...]` não pode ser aprovado.
 - Mudar o texto cancela a aprovação. Mudar a conversa descarta os rascunhos.
+- Atestado e pedido de exames só são redigidos se a IA citar uma frase que esteja mesmo na conversa. Se ela recusar, você pode escrever o documento.
 - A assinatura só vale para o texto aprovado e exige que o CPF do certificado seja o informado.
 - O programa só atende o próprio computador e não aceita pedidos de outros sites.
 
@@ -133,6 +147,8 @@ Licença [Apache 2.0](LICENSE). O programa é fornecido sem garantias. A decisã
 ## English
 
 Consulta Aberta ("Open Visit") turns a spoken health visit in Brazilian Portuguese into draft documents that the professional must review before a PDF exists. The PDF can then be signed with a Brazilian ICP-Brasil cloud certificate. It serves physicians, physiotherapists and other health workers.
+
+A reproducible evaluation with eight fictitious visits is included. In the first run, with free local models and synthetic voices, 3 of 89 clinical facts were lost from typed conversations and 10 of 89 from spoken ones.
 
 It runs on the user's own computer. Speech recognition (Whisper) and drafting (Ollama) can both run locally at no cost, or through the OpenAI API. Nothing is stored after the visit is closed.
 

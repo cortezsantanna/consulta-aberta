@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
+from difflib import SequenceMatcher
 from pathlib import Path
 
 from .config import OPENAI, Config
@@ -122,8 +123,25 @@ def _comprovado(exige: str, conversa: str, cfg: Config) -> bool:
     achado = re.match(r"\W*SIM\W+(.+)", resposta, re.I | re.S)
     if not achado:
         return False
-    citacao = _palavras(achado[1].splitlines()[0])
-    return len(citacao.split()) >= 3 and citacao in _palavras(conversa)
+    return citacao_existe(achado[1].splitlines()[0], conversa)
+
+
+NUMEROS = set("um uma dois duas tres três quatro cinco seis sete oito nove dez onze doze treze "
+              "quatorze catorze quinze vinte trinta quarenta cinquenta sessenta noventa".split())
+
+
+def citacao_existe(citacao: str, conversa: str) -> bool:
+    """Aceita pequenas diferenças de grafia, mas nunca um número diferente."""
+    c, texto = _palavras(citacao).split(), _palavras(conversa).split()
+    if len(c) < 3:
+        return False
+    numeros = [p for p in c if p.isdigit() or p in NUMEROS]
+    for i in range(max(1, len(texto) - len(c) + 1)):
+        trecho = texto[i:i + len(c)]
+        if ([p for p in trecho if p.isdigit() or p in NUMEROS] == numeros and
+                SequenceMatcher(None, " ".join(c), " ".join(trecho)).ratio() >= 0.88):
+            return True
+    return False
 
 
 def _palavras(texto: str) -> str:

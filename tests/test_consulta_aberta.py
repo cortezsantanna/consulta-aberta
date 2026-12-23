@@ -277,6 +277,22 @@ def test_documento_exige_frase_da_conversa(servico):
     assert redacao.redigir(m, conversa, cfg) == "Afastamento de três dias."
 
 
+def test_citacao():
+    conversa = "Evite repouso.\nVou lhe dar um atestado de 3 dias.\nRetorno em 2 semanas."
+    assert redacao.citacao_existe("Vou lhe dar um atesto de 3 dias.", conversa)
+    assert not redacao.citacao_existe("Vou lhe dar um atestado de 5 dias.", conversa)
+    assert not redacao.citacao_existe("Preciso que o senhor fique afastado do trabalho", conversa)
+    assert not redacao.citacao_existe("atestado", conversa)
+
+
+def test_escreve_documento_que_a_ia_recusou(cli):
+    a = cli.iniciar()
+    cli.rascunho(a, "atestado")
+    d = a + "/documentos/atestado"
+    assert cli("POST", d + "/aprovacao", json={"texto": "Afastamento de 2 dias.", "revisei": True}).status_code == 200
+    assert cli.doc(a, "atestado")["aprovado"] and not cli.doc(a, "atestado")["nao_se_aplica"]
+
+
 def test_openai(servico, tmp_path):
     cfg = Config(redacao="openai", transcricao="openai", openai_chave="chave",
                  openai_url=servico.url + "/v1")

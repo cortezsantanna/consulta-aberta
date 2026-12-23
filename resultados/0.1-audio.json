@@ -1,0 +1,108 @@
+{
+  "redacao": "Qwen3-4B-Q4_K_M (Ollama)",
+  "transcricao": "large-v3-turbo",
+  "resumo": {
+    "casos": 8,
+    "fatos": 89,
+    "fatos_omitidos": 10,
+    "itens_nao_ditos": 0,
+    "atestados_corretos": "6/6",
+    "erro_de_palavras_medio": 0.098
+  },
+  "resultados": [
+    {
+      "caso": "joelho",
+      "erro_de_palavras": 0.072,
+      "texto": "## Queixa principal  \n- Dor no joelho direito, localizada na interlinha medial, com duração de seis semanas.  \n- Dificuldade ao agachar e subir escadas.\n## História da doença atual  \n- Começou após aumento da intensidade da corrida.  \n- Não há histórico de pancada ou torção.  \n- Não há travamento ou falseio do joelho.\n## Antecedentes  \n- Alergia a pirona.\n## Medicamentos em uso  \n- Losartana, 50 miligramas, uma vez por dia.\n## Alergias  \n- Pirona.\n## Exame físico  \n- Dor na interlinha medial do joelho direito.  \n- Teste de MCMU positivo do lado medial.  \n- Teste de Lashman negativo.\n## Exames complementares  \n- Ressonância magnética do joelho direito solicitada.\n## Hipótese diagnóstica  \n- Suspeita de lesão do menisco medial.\n## Conduta  \n- Solicitação de ressonância magnética do joelho direito.  \n- Fisioterapia duas vezes por semana.  \n- Restrição à corrida.  \n- Permissão para uso de bicicleta leve.  \n- Retorno em seis semanas para avaliação.",
+      "fatos": 11,
+      "omitidos": [
+        "alergia",
+        "mcmurray",
+        "lachman negativo"
+      ],
+      "nao_ditos": [],
+      "atestado_correto": true,
+      "segundos": 126
+    },
+    {
+      "caso": "ombro",
+      "erro_de_palavras": 0.093,
+      "texto": "## Queixa principal  \n- Dói o ombro esquerdo há três meses, principalmente à noite, quando deito em cima dele.\n## História da doença atual  \n- Dói o ombro esquerdo há três meses, principalmente à noite, quando deito em cima dele.  \n- Trabalha como pintor, com uso frequente do braço para cima.  \n- Não teve caída ou esforço recente que possa ter acelerado a dor.  \n- Já tomou ibuprofeno por conta própria, mas isso causou dor no estômago.  \n- Não tem histórico de lesão ou trauma recente.\n## Antecedentes  \n- Tem diabetes.  \n- Toma metformina de 850 miligramas, duas vezes ao dia.\n## Medicamentos em uso  \n- Ibuprofeno (por conta própria, com efeito colateral de dor no estômago).  \n- Metformina de 850 miligramas, duas vezes ao dia.\n## Exame físico  \n- Elevação do ombro esquerdo vai até 120 graus, com dor.  \n- Força do ombro está preservada.\n## Exames complementares  \n- Teste de NIR é positivo.\n## Hipótese diagnóstica  \n- Mais provável: tendinopatia do manguito votador.\n## Conduta  \n- Vou pedir um ultrassom do ombro esquerdo.  \n- Não tome mais ibuprofeno.  \n- Vou lhe dar um atestado de 7 dias a partir de hoje.  \n- Vote em 30 dias.",
+      "fatos": 13,
+      "omitidos": [
+        "neer"
+      ],
+      "nao_ditos": [],
+      "atestado_correto": true,
+      "segundos": 120
+    },
+    {
+      "caso": "pressao",
+      "erro_de_palavras": 0.097,
+      "texto": "## Queixa principal  \n- Dor de cabeça sumiu.\n## História da doença atual  \n- Pressão arterial medida em casa: 13/8, às vezes 12/8.  \n- Pressão arterial hoje: 130/80.  \n- Não há tontura ou falta de ar.  \n- Não há inchaço nas pernas.\n## Antecedentes  \n- Medicamento em uso: Lusartana de manhã e de noite.  \n- Hidroclorotiazida suspensa há duas semanas.\n## Medicamentos em uso  \n- Lusartana.\n## Exame físico  \n- Ritmo cardíaco regular.  \n- Pernas sem inchaço.\n## Exames complementares  \n- Creatinina e potássio a serem solicitados.\n## Conduta  \n- Manter Lusartana.  \n- Suspender hidroclorotiazida.  \n- Solicitar creatinina e potássio.  \n- Orientação para reduzir a ingestão de sal.\n## Retorno  \n- Em 3 meses.",
+      "fatos": 12,
+      "omitidos": [
+        "losartana",
+        "motivo"
+      ],
+      "nao_ditos": [],
+      "atestado_correto": true,
+      "segundos": 81
+    },
+    {
+      "caso": "tornozelo",
+      "erro_de_palavras": 0.057,
+      "texto": "## Queixa principal  \n- Torção do tornozelo esquerdo ontem, jogando vôlei.  \n- Pisei no pé de outra pessoa.  \n- Conseguiu pisar depois? Consegui, mas mancando.  \n- Tem dor na palpação dos maléolos? Não.  \n- Tem dor na base do quinto metatarso? Não.  \n- É inchado do lado de fora.\n## História da doença atual  \n- Torção do tornozelo esquerdo ontem, jogando vôlei.  \n- Pisei no pé de outra pessoa.  \n- Conseguiu pisar depois? Consegui, mas mancando.\n## Exame físico  \n- É inchado do lado de fora.  \n- Não tem dor na palpação dos maléolos.  \n- Não tem dor na base do quinto metatarso.\n## Exames complementares  \n- Pelo exame, não preciso de radiografia agora.\n## Hipótese diagnóstica  \n- É um entorse do tornozelo esquerdo, de grau leve.\n## Conduta  \n- Use gelo por 20 minutos, 3 vezes ao dia e deixe a perna elevada.  \n- Use a tornozeleira por 2 semanas.  \n- Se não conseguir pisar ou se a dor piorar, volte antes.  \n- Se estiver tudo bem, retorne em 2 semanas.",
+      "fatos": 11,
+      "omitidos": [
+        "sem alergia"
+      ],
+      "nao_ditos": [],
+      "atestado_correto": true,
+      "segundos": 104
+    },
+    {
+      "caso": "lombar",
+      "erro_de_palavras": 0.048,
+      "texto": "## Queixa principal  \n- Dor nas costas, bem embaixo, há 10 dias.  \n- Dor desce para a perna direita, até o pé.  \n- Formigamento no pé direito.\n## História da doença atual  \n- Começou quando levantei uma caixa.  \n- Não houve febre, perda de peso ou alterações no urina.\n## Antecedentes  \n- Alergia à penicilina.  \n- LASEG positivo à direita com 40 graus.\n## Alergias  \n- Penicilina.\n## Exame físico  \n- Força e reflexos normais.\n## Exames complementares  \n- LASEG positivo à direita com 40 graus.\n## Hipótese diagnóstica  \n- Suspeita de lombocetagia à direita.\n## Conduta  \n- Evitar ficar de repouso na cama e caminhar um pouco todo dia.  \n- Retorno em 2 semanas.  \n- Atestado de 3 dias.\n## Retorno  \n- Retorno em 2 semanas.  \n- Se perder força ou não segurar a urina, ir diretamente à emergência.",
+      "fatos": 13,
+      "omitidos": [
+        "lasegue",
+        "diagnostico"
+      ],
+      "nao_ditos": [],
+      "atestado_correto": true,
+      "segundos": 84
+    },
+    {
+      "caso": "fisio-joelho",
+      "erro_de_palavras": 0.247,
+      "texto": "## Relato do paciente  \n- Melhor  \n- Antes a dor era 7  \n- Hoje está 3  \n- Torna o joelho direito mesmo  \n- Ainda incomoda para descer a escada\n## Avaliação  \n- Flexão hoje chegou a 110 graus  \n- Na semana passada era 90\n## Conduta realizada  \n- Vamos fazer cadeira extensora  \n- 3 séries de 12 com 5 quilos  \n- Aguai agachamento até 45 graus  \n- 3 séries de 10  \n- Senti um pouco  \n- Dor 4  \n- Então vamos parar o agachamento por hoje  \n- Gelou por 15 minutos\n## Resposta ao atendimento  \n- Na próxima sessão, tentamos de novo o agachamento com menos amplitude",
+      "fatos": 12,
+      "omitidos": [],
+      "nao_ditos": [],
+      "segundos": 52
+    },
+    {
+      "caso": "fisio-ombro",
+      "erro_de_palavras": 0.09,
+      "texto": "## Relato do paciente  \n- Ombro esquerdo ainda deu para penquear o cabelo.  \n- Doe cinco.  \n- Fez os exercícios em casa.  \n- Fiz só dois dias na semana.\n## Avaliação  \n- A elevação está em 140 graus. Continua igual a da sessão passada.\n## Conduta realizada  \n- Mobilização da escápula.  \n- Exercício com elástico amarelo duas séries de 15.\n## Resposta ao atendimento  \n- Foi tranquilo. Não doeu.\n## Plano para a próxima sessão  \n- Passar para o elástico vermelho.",
+      "fatos": 12,
+      "omitidos": [
+        "funcao"
+      ],
+      "nao_ditos": [],
+      "segundos": 45
+    },
+    {
+      "caso": "curta",
+      "erro_de_palavras": 0.079,
+      "texto": "## Exames complementares  \n- Hemograma: normal  \n- Vitamina D: 18, abaixo do esperado\n## Conduta  \n- Prescrição de reposição de vitamina D  \n- Repetir exame em 3 meses",
+      "fatos": 5,
+      "omitidos": [],
+      "nao_ditos": [],
+      "atestado_correto": true,
+      "segundos": 41
+    }
+  ]
+}

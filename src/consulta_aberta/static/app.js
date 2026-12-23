@@ -169,7 +169,8 @@ function cartao(d) {
   if (!d.criado) { topo.append(botao("Criar rascunho", criar)); return c; }
   if (d.nao_se_aplica) {
     topo.append(el("span", { className: "estado", textContent: "Não se aplica" }));
-    c.append(el("p", { className: "dica", textContent: d.nao_se_aplica }), botao("Tentar de novo", criar, "discreto"));
+    c.append(el("p", { className: "dica", textContent: d.nao_se_aplica }), el("div", { className: "acoes" },
+        botao("Tentar de novo", criar), botao("Escrever eu mesmo", () => { d.nao_se_aplica = ""; desenhar(); })));
     return c;
   }
   const rotulos = d.assinado ? "Assinado" : d.aprovado ? "Aprovado" : d.pendencias ? `${d.pendencias} para confirmar` : "Rascunho";
