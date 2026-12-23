@@ -1,0 +1,10 @@
+titulo: Atestado
+ordem: 3
+profissoes: medico
+exige: o profissional disse que daria atestado, declaração ou dias de afastamento
+---
+Redija um atestado curto, em um único parágrafo, sem seções nem itens. Ele deve dizer só que o paciente foi atendido e por quantos dias precisa se afastar.
+Informe o número de dias e a data de início exatamente como foram ditos. Se faltarem, use [confirmar: ...].
+Não inclua queixa, diagnóstico, CID, exame físico, remédios nem outros dados de saúde.
+--- demonstração ---
+NÃO SE APLICA: Na conversa de exemplo não houve indicação de afastamento.

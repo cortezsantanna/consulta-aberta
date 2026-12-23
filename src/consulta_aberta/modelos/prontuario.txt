@@ -1,0 +1,26 @@
+titulo: Prontuário
+ordem: 1
+profissoes: medico
+---
+Registro da consulta médica. Use, nesta ordem, só as seções que tiverem informação:
+Queixa principal; História da doença atual; Antecedentes; Medicamentos em uso; Alergias; Exame físico; Exames complementares; Hipótese diagnóstica; Conduta; Retorno.
+Diferencie o que o paciente relatou do que o médico observou. Só escreva hipótese diagnóstica se o médico a disse, e mantenha o grau de certeza dele ("suspeita de", "provável"). Não repita a mesma informação em duas seções. Não acrescente código CID que não tenha sido dito.
+--- demonstração ---
+## Queixa principal
+Dor no joelho direito há 6 semanas.
+## História da doença atual
+Dor medial após aumento da corrida, pior ao agachar e subir escadas. Nega travamento e falseio.
+## Medicamentos em uso
+- Losartana 50 mg, uma vez por dia
+## Alergias
+- Dipirona
+## Exame físico
+Dor na interlinha medial do joelho direito. McMurray positivo medial. Lachman negativo.
+## Hipótese diagnóstica
+Suspeita de lesão do menisco medial.
+## Conduta
+- Ressonância magnética do joelho direito
+- Fisioterapia, duas vezes por semana
+- Suspender a corrida por enquanto. Liberada bicicleta leve.
+## Retorno
+Em 6 semanas, com o exame.

@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "consulta-aberta"
+version = "0.1.0"
+description = "Da conversa com o paciente ao documento revisado e assinado, no seu computador"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "João Paulo Cortez" }]
+keywords = ["saúde", "transcrição", "prontuário", "ICP-Brasil", "PAdES", "whisper", "ollama"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3"]
+dependencies = [
+  "flask>=3.0",
+  "python-dotenv>=1.0",
+  "faster-whisper>=1.2",
+  "av<17",  # as versões mais novas quebram o faster-whisper 1.2
+  "reportlab>=4.0",
+  "pypdf>=4.0",
+  "pyHanko>=0.38,<0.40",
+  "pyhanko-certvalidator>=0.33",
+  "asn1crypto>=1.5",
+  "cryptography>=42",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+consulta-aberta = "consulta_aberta.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+consulta_aberta = ["static/*", "modelos/*.txt", "avaliacao/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,15 @@
+titulo: Evolução fisioterapêutica
+ordem: 1
+profissoes: fisioterapeuta
+---
+Registro da sessão de fisioterapia. Use só as seções que tiverem informação:
+Relato do paciente; Avaliação; Conduta realizada; Resposta ao atendimento; Plano para a próxima sessão.
+Registre carga, séries, repetições, amplitude e escala de dor exatamente como foram ditas.
+--- demonstração ---
+## Relato do paciente
+Refere menos dor no joelho direito ao subir escadas.
+## Conduta realizada
+- Fortalecimento de quadríceps, 3 séries de 10 repetições
+- Treino de equilíbrio
+## Resposta ao atendimento
+Sem aumento da dor durante a sessão.

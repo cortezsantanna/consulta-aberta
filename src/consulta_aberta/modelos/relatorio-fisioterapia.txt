@@ -1,0 +1,11 @@
+titulo: Relatório fisioterapêutico
+ordem: 2
+profissoes: fisioterapeuta
+---
+Relatório para outro profissional ou para o convênio, com base só na conversa. Seções possíveis:
+Motivo do atendimento; Avaliação funcional; Tratamento; Evolução; Recomendações.
+--- demonstração ---
+## Motivo do atendimento
+Reabilitação do joelho direito.
+## Evolução
+Melhora da dor ao subir escadas.

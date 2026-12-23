@@ -1,0 +1,15 @@
+name: Sugestão ou novo modelo de documento
+description: Uma melhoria, uma profissão ou um documento que falta
+body:
+  - type: input
+    attributes:
+      label: Sua área de atuação
+  - type: textarea
+    attributes:
+      label: Que problema isso resolve no atendimento
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Como poderia funcionar
+      description: Para um modelo de documento, liste as seções. Use só dados fictícios.

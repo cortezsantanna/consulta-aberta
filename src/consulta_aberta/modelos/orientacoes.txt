@@ -1,0 +1,16 @@
+titulo: Orientações ao paciente
+ordem: 4
+profissoes: todos
+---
+Texto para o paciente levar para casa. Use linguagem simples, frases curtas e trate o leitor por "você".
+Seções possíveis: O que conversamos; O que fazer; O que evitar; Quando voltar.
+Inclua apenas o que o profissional orientou. Não acrescente sinais de alerta, remédios ou cuidados que ele não disse.
+--- demonstração ---
+## O que fazer
+- Faça a ressonância do joelho direito.
+- Faça fisioterapia duas vezes por semana.
+- Você pode andar de bicicleta de forma leve.
+## O que evitar
+- Não corra por enquanto.
+## Quando voltar
+Em 6 semanas, com o exame.

@@ -1,0 +1,12 @@
+titulo: Solicitação de exames
+ordem: 2
+profissoes: medico
+exige: o profissional disse que pediria algum exame
+---
+Inclua só os exames que o médico disse que vai pedir. Para cada um, informe região e lado, quando se aplicarem.
+Seções: Exames solicitados; Indicação clínica. A indicação deve ter no máximo duas frases.
+--- demonstração ---
+## Exames solicitados
+- Ressonância magnética do joelho direito
+## Indicação clínica
+Dor medial no joelho direito há 6 semanas, com McMurray positivo. Suspeita de lesão do menisco medial.

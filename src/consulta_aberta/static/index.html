@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consulta Aberta</title>
+<link rel="icon" href="/static/icone.svg">
+<link rel="stylesheet" href="/static/estilo.css">
+</head>
+<body>
+<header>
+  <img src="/static/icone.svg" alt="" width="30" height="30">
+  <strong>Consulta Aberta</strong>
+  <span id="paciente-atual"></span>
+  <button id="encerrar" class="discreto" hidden>Encerrar e apagar</button>
+</header>
+
+<p id="faixa-demo" class="faixa" hidden>Demonstração: use só dados fictícios. A assinatura é simulada e não tem validade.</p>
+<div id="aviso" role="status" aria-live="polite"></div>
+
+<main>
+  <section id="tela-inicio">
+    <h1>Novo atendimento</h1>
+    <form id="form-inicio" novalidate>
+      <fieldset>
+        <legend>Quem atende</legend>
+        <label>Profissão <select id="profissao" name="profissao"></select></label>
+        <label>Nome completo <input name="nome" autocomplete="name" maxlength="120"></label>
+        <label><span id="rotulo-registro">Registro</span> <input name="registro" maxlength="120"></label>
+      </fieldset>
+      <fieldset>
+        <legend>Quem é atendido</legend>
+        <label>Nome do paciente <input name="paciente" autocomplete="off" maxlength="120"></label>
+      </fieldset>
+      <div class="destinos">
+        <p><b>Áudio:</b> <span id="destino-audio"></span></p>
+        <p><b>Texto para a IA:</b> <span id="destino-texto"></span></p>
+      </div>
+      <label class="marcar"><input type="checkbox" name="consentimento">
+        <span>O paciente sabe que a conversa será gravada e tratada por IA, para onde os dados vão, e concordou.</span></label>
+      <button class="principal">Começar</button>
+    </form>
+  </section>
+
+  <section id="tela-conversa" hidden>
+    <h1>Conversa</h1>
+    <div class="gravador">
+      <button id="gravar" class="principal">Gravar</button>
+      <button id="pausar" hidden>Pausar</button>
+      <span id="tempo" hidden>00:00</span>
+      <label class="arquivo" id="enviar-arquivo">Enviar áudio
+        <input type="file" id="arquivo" accept="audio/*,.webm,.m4a,.mp4"></label>
+    </div>
+    <label for="conversa">Transcrição</label>
+    <textarea id="conversa" rows="14" placeholder="O texto aparece aqui depois da gravação. Você também pode digitar ou colar."></textarea>
+    <p class="dica">Corrija nomes de remédios, doses e lado do corpo antes de continuar. O áudio é apagado depois da transcrição.</p>
+    <button id="ir-documentos" class="principal">Continuar para os documentos</button>
+  </section>
+
+  <section id="tela-documentos" hidden>
+    <h1>Documentos</h1>
+    <button id="voltar" class="discreto">Voltar à conversa</button>
+    <div id="lista-documentos"></div>
+  </section>
+</main>
+
+<footer>Rascunho feito por IA pode ter erros e omissões. A revisão e a responsabilidade são do profissional.</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

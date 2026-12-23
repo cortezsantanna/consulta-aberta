@@ -1,0 +1,51 @@
+:root { color-scheme: light dark;
+  --fundo:#f5f6f8; --papel:#fff; --texto:#1c232d; --suave:#566170; --linha:#cdd4dd;
+  --cor:#1f4e8c; --sobre-cor:#fff; --alerta:#8a4b00; --alerta-fundo:#fff3dd; --erro:#a3201d; --certo:#1c6b3a; }
+@media (prefers-color-scheme: dark) { :root {
+  --fundo:#13171d; --papel:#1c222b; --texto:#e8ecf1; --suave:#a5b0bf; --linha:#3b4552;
+  --cor:#8db8f2; --sobre-cor:#0e1a2b; --alerta:#ffcf8a; --alerta-fundo:#38290f; --erro:#ff9d97; --certo:#86d9a5; } }
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; background:var(--fundo); color:var(--texto); font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif }
+header { display:flex; align-items:center; gap:.6rem; padding:.7rem 1.2rem; background:var(--papel); border-bottom:1px solid var(--linha) }
+#paciente-atual { color:var(--suave); overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+#encerrar { margin-left:auto; white-space:nowrap }
+main { max-width:780px; margin:0 auto; padding:1.6rem 1.2rem 3rem }
+h1 { font-size:1.55rem; line-height:1.25; margin:0 0 1.1rem }
+h2 { font-size:1.08rem; margin:0 }
+fieldset { border:0; padding:0; margin:0 0 1.3rem; display:grid; gap:.8rem }
+legend { font-weight:650; padding:0; margin-bottom:.5rem }
+label { font-weight:550 }
+input:not([type=checkbox]):not([type=file]), select, textarea { display:block; width:100%; margin-top:.25rem; padding:.62rem .7rem;
+  font:inherit; color:inherit; background:var(--papel); border:1px solid var(--linha); border-radius:7px }
+textarea { resize:vertical; font-weight:400 }
+:focus-visible { outline:3px solid var(--cor); outline-offset:2px }
+button, .arquivo, a.botao { display:inline-block; font:inherit; font-weight:600; padding:.58rem 1rem; border:1px solid var(--linha); border-radius:7px;
+  background:var(--papel); color:var(--texto); cursor:pointer; text-decoration:none }
+button:hover, .arquivo:hover, a.botao:hover { border-color:var(--cor) }
+.principal { background:var(--cor); border-color:var(--cor); color:var(--sobre-cor) }
+button:disabled { opacity:.5; cursor:default }
+.discreto { background:none; padding:.35rem .7rem; font-size:.93rem }
+.arquivo input { position:absolute; opacity:0; width:1px; height:1px }
+.arquivo:focus-within { outline:3px solid var(--cor); outline-offset:2px }
+.marcar { display:flex; gap:.65rem; align-items:flex-start; font-weight:400; margin:1rem 0 }
+.marcar input { width:1.2rem; height:1.2rem; margin-top:.18rem; flex:none }
+.destinos { border-block:1px solid var(--linha); padding:.7rem 0 } .destinos p { margin:.1rem 0 }
+.dica, footer { color:var(--suave); font-size:.93rem }
+footer { max-width:780px; margin:0 auto; padding:0 1.2rem 2rem }
+.faixa { margin:0; padding:.55rem 1.2rem; background:var(--alerta-fundo); color:var(--alerta); text-align:center }
+#aviso { max-width:780px; margin:0 auto; padding:0 1.2rem }
+#aviso p { margin:1rem 0 0; padding:.65rem .85rem; background:var(--papel); border:1px solid var(--linha); border-radius:7px }
+#aviso .erro { color:var(--erro); border-color:currentColor } #aviso .certo { color:var(--certo); border-color:currentColor }
+.gravador { display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; margin-bottom:1.2rem }
+#tempo { font-variant-numeric:tabular-nums; font-weight:650 }
+.gravando #gravar { background:var(--erro); border-color:var(--erro) }
+#lista-documentos { margin-top:1rem; border-top:1px solid var(--linha) }
+.documento { padding:1.1rem 0; border-bottom:1px solid var(--linha) }
+.topo { display:flex; align-items:center; gap:.8rem; justify-content:space-between; flex-wrap:wrap }
+.estado { font-size:.9rem; font-weight:600; color:var(--suave) } .estado.certo { color:var(--certo) }
+.corpo { margin-top:.8rem } .acoes { display:flex; flex-wrap:wrap; gap:.6rem }
+.apontamentos { margin:.9rem 0 0; padding:.7rem .85rem; background:var(--alerta-fundo); color:var(--alerta); border-radius:7px }
+.apontamentos ul { margin:.35rem 0 0; padding-left:1.2rem }
+@media (max-width:520px) { main { padding-top:1.1rem } #paciente-atual { display:none } .topo button { width:auto } }
+.cpf { display:block; max-width:18rem; margin-bottom:.8rem }

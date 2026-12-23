@@ -1,0 +1,22 @@
+name: Erro no programa ou no rascunho
+description: Algo não funcionou ou o documento saiu errado
+body:
+  - type: checkboxes
+    attributes:
+      label: Privacidade
+      options:
+        - label: Não há dados de pacientes reais neste relato.
+          required: true
+  - type: textarea
+    attributes:
+      label: O que aconteceu
+      description: Se for um erro do rascunho, recrie a conversa com dados fictícios.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: O que você esperava
+  - type: input
+    attributes:
+      label: Sistema e modelos usados
+      placeholder: "Mac, transcrição large-v3-turbo, Ollama qwen3:8b"

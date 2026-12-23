@@ -1,0 +1,11 @@
+titulo: Registro de atendimento
+ordem: 1
+profissoes: outro
+---
+Registro objetivo do atendimento. Use só as seções que tiverem informação:
+Motivo do atendimento; Relato; Observações do profissional; Conduta combinada; Próximos passos.
+--- demonstração ---
+## Motivo do atendimento
+Primeira conversa de avaliação.
+## Próximos passos
+Novo encontro em 15 dias.
