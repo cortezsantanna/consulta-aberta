@@ -1,0 +1,30 @@
+name: testes no Mac
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 9 * * 1"
+permissions:
+  contents: read
+jobs:
+  testes:
+    strategy:
+      fail-fast: false
+      matrix:
+        sistema: [macos-latest]
+        python: ["3.13"]
+    runs-on: ${{ matrix.sistema }}
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -e ".[dev]"
+      - run: pytest
+      - name: Abrir o programa em modo de demonstração
+        run: python tests/abrir_demo.py
+      - name: Leitura de áudio
+        run: python -c "import av, faster_whisper; print(av.__version__, faster_whisper.__version__)"

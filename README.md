@@ -8,6 +8,8 @@ Transcreve a conversa com o paciente, redige o rascunho dos documentos e, depois
 
 > **Versão 0.1, para testes com dados fictícios.** Não use em atendimentos reais. Ainda faltam a validação clínica, gravações de pessoas reais e testes com um provedor real de certificado. O uso da OpenAI foi testado só com um serviço simulado.
 
+Os testes automáticos rodam em Windows e Linux a cada mudança. No Mac, passaram na primeira versão publicada, com Python 3.10. As execuções seguintes foram canceladas por falta de máquinas no GitHub e serão repetidas toda semana.
+
 ![Tela da conversa transcrita](docs/conversa.png)
 
 ## Como funciona
