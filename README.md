@@ -12,6 +12,12 @@ Os testes automáticos rodam em Windows e Linux a cada mudança. No Mac, passara
 
 ![Tela da conversa transcrita](docs/conversa.png)
 
+## Por que este projeto existe
+
+O Consulta Aberta nasceu da experiência com o [Adjuva](https://adjuva.tech), um sistema mais completo que criei e uso no meu consultório. O Adjuva é um produto comercial. O Consulta Aberta é gratuito e aberto, para levar essa tecnologia a quem não pode pagar por ela: profissionais autônomos, clínicas pequenas e serviços públicos.
+
+Menos tempo digitando significa mais atenção ao paciente. Créditos, testes e contribuições vão para melhorar a transcrição em português, reduzir erros e atender mais profissões.
+
 ## Como funciona
 
 1. **Consentimento:** o atendimento só começa depois que o paciente concorda.
@@ -153,6 +159,12 @@ Consulta Aberta ("Open Visit") turns a spoken health visit in Brazilian Portugue
 A reproducible evaluation with eight fictitious visits is included. In the first run, with free local models and synthetic voices, 3 of 89 clinical facts were lost from typed conversations and 10 of 89 from spoken ones.
 
 It runs on the user's own computer. Speech recognition (Whisper) and drafting (Ollama) can both run locally at no cost, or through the OpenAI API. Nothing is stored after the visit is closed.
+
+### Why this project exists
+
+Consulta Aberta grew out of my experience with [Adjuva](https://adjuva.tech), a more complete system that I built and use in my own practice. Adjuva is a commercial product. Consulta Aberta is free and open, to bring this technology to those who cannot pay for it: independent professionals, small clinics and public services.
+
+Less time typing means more attention to the patient. Credits, testing and contributions go toward better transcription in Portuguese, fewer errors and support for more professions.
 
 **Status:** early release (0.1), for testing with fictitious data only. It has not been clinically validated.
 
