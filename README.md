@@ -14,7 +14,9 @@ Os testes automáticos rodam em Windows e Linux a cada mudança. No Mac, passara
 
 ## Por que este projeto existe
 
-O Consulta Aberta nasceu da experiência com o [Adjuva](https://adjuva.tech), um sistema mais completo que criei e uso no meu consultório. O Adjuva é um produto comercial. O Consulta Aberta é gratuito e aberto, para levar essa tecnologia a quem não pode pagar por ela: profissionais autônomos, clínicas pequenas e serviços públicos.
+O Consulta Aberta é baseado no [Adjuva](https://adjuva.tech), um software pago e mais completo que criei e uso em consultas reais no meu consultório desde meados de 2026. Os dois seguem o mesmo fluxo: conversa, rascunho, revisão e assinatura. O módulo de assinatura digital veio do Adjuva. O restante foi escrito para este projeto, com opções gratuitas que rodam no próprio computador, e ainda não foi usado em consultas reais.
+
+O Consulta Aberta é gratuito e aberto, para levar essa tecnologia a quem não pode pagar por ela: profissionais autônomos, clínicas pequenas e serviços públicos.
 
 Menos tempo digitando significa mais atenção ao paciente. Créditos, testes e contribuições vão para melhorar a transcrição em português, reduzir erros e atender mais profissões.
 
@@ -162,7 +164,9 @@ It runs on the user's own computer. Speech recognition (Whisper) and drafting (O
 
 ### Why this project exists
 
-Consulta Aberta grew out of my experience with [Adjuva](https://adjuva.tech), a more complete system that I built and use in my own practice. Adjuva is a commercial product. Consulta Aberta is free and open, to bring this technology to those who cannot pay for it: independent professionals, small clinics and public services.
+Consulta Aberta is based on [Adjuva](https://adjuva.tech), a more complete paid product that I built and have used in real visits in my own practice since mid-2026. Both follow the same workflow: conversation, draft, review and signature. The digital signature module came from Adjuva. The rest was written for this project, with free options that run on the user's own computer, and has not yet been used in real visits.
+
+Consulta Aberta is free and open, to bring this technology to those who cannot pay for it: independent professionals, small clinics and public services.
 
 Less time typing means more attention to the patient. Credits, testing and contributions go toward better transcription in Portuguese, fewer errors and support for more professions.
 
